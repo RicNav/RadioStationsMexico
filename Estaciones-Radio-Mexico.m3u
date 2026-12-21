@@ -310,7 +310,7 @@ https://dai2.xumo.com/amagi_hls_data_xumo1212A-viziomoovimex/CDN/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal10Cancun.mx" tvg-logo="https://i.imgur.com/TvTn3hO.png" group-title="Mexico",Canal 10 Cancún (720p) [Not 24/7]
 http://stream2.dynalias.com:1935/live/tvlive1/playlist.m3u8
 
-#EXTINF:-1 tvg-id="XEWTTDT.mx" tvg-logo="https://media.localbtv.com/images/sandiegobtv/logos/12.1.png" group-title="Mexico",Canal 12 (XETW-TDT) (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="XEWTTDT.mx" tvg-logo="https://en.wikipedia.org/wiki/XEWT-TDT#/media/File:XEWT-TV_NewLogo.png" group-title="Mexico",Canal 12 (XETW-TDT) (1080p) [Not 24/7]
 https://hls.youtb.workers.dev/channel/UCjwXjnO3BGePtB7gSKEpoqA.m3u8
 
 #EXTINF:-1 tvg-id="Canal26.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Canal_26_logo_%282022%29.svg/512px-Canal_26_logo_%282022%29.svg.png" group-title="Mexico",Canal 26 (720p)
