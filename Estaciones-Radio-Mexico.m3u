@@ -49,7 +49,7 @@ https://25063.live.streamtheworld.com/XHMFMAAC
 https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/64a44d807cb6630627ab0c82
 
 #EXTINF:-1 radio="true" ,radio 1  tvg-logo="https://i.iheart.com/v3/re/new_assets/5ce72d5ee0cd6a6abec51390?ops=fit(480%2C480)%2Cresize(0%2C195)" group-title="Baladas, Romántica y Pop Latino", Radio Felicidad 1180 AM
-https://14613.live.streamtheworld.com/XEFRAMAAC
+https://playerservices.streamtheworld.com/api/livestream-redirect/XEFRAMAAC.m3u8
 
 #EXTINF:-1 radio="true" ,radio 1  tvg-logo="https://imgsvr.radiocut.site/get/crop/center/200/200/radio_logos/ad/f7/adf785b2-9655-429f-a09a-917963b97266.jpg" group-title="Inglés", Alfa Radio 91.3 FM Pop
 https://18123.live.streamtheworld.com/XHFAJ_FM.mp3?dist=grc-web&t=1797896456244
