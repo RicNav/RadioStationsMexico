@@ -70,7 +70,7 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR24_S01AAC.
 https://23023.live.streamtheworld.com/ACIR13_S01AAC
 
 #EXTINF:-1 radio="true" ,radio 1 tvg-logo="https://i.iheart.com/v3/re/new_assets/5bc5ec96c7977ca1c9302271?ops=fit(480%2C480)%2Cresize(0%2C195)" group-title="Inglés", Mix en Vivo Rock y Pop
-https://18683.live.streamtheworld.com/ACIR09_S01AAC
+https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR09_S01AAC.m3u8
 
 #EXTINF:-1 radio="true" ,radio 1 tvg-logo="https://i.iheart.com/v3/re/new_assets/5cb764bf2ee23a1013a58393?ops=fit(480%2C480)%2Cresize(0%2C195)" group-title="Baladas, Romántica y Pop Latino", Las Imprescindibles en Felicidad Clásicas 70 y 80s
 https://18733.live.streamtheworld.com/ACIR18_S01AAC
