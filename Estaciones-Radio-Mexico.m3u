@@ -54,14 +54,14 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/XEFRAMAAC.m3u8
 #EXTINF:-1 radio="true" ,radio 1  tvg-logo="https://imgsvr.radiocut.site/get/crop/center/200/200/radio_logos/ad/f7/adf785b2-9655-429f-a09a-917963b97266.jpg" group-title="Inglés", Alfa Radio 91.3 FM Pop
 https://18123.live.streamtheworld.com/XHFAJ_FM.mp3?dist=grc-web&t=1797896456244
 
-#EXTINF:-1 radio="true" ,radio 1 tvg-logo="https://i.iheart.com/v3/re/new_assets/5ea788257ba15486d603ab73?ops=fit(480%2C480)%2Cresize(0%2C195)" group-title="Oldies", Fórmula Acústica 104.1
+#EXTINF:-1 radio="true" ,radio 1 tvg-logo="https://i.iheart.com/v3/re/new_assets/5ea788257ba15486d603ab73?ops=fit(480%2C480)%2Cresize(0%2C195)" group-title="Oldies", Fórmula Acústica 104.1 HD
 https://n08.radiojar.com/3zcudxmb4k0uv
 
 #EXTINF:-1 radio="true" ,radio 1  tvg-logo="https://trion.fm/wp-content/uploads/2020/07/trion-logo-header.png" group-title="Inglés", Trión 103.3 FM Pop
 https://n11.radiojar.com/4f89tufzv9duv?callLetters=XERFR-HD2&country=MX&rj-ttl=5&site-url=https%3A%2F%2Fwww.iheart.com%2Flive%2Ftrion-1033-hd-cdmx-8555%2F&dist=iheart&terminalid=164&locale=es-MX&rj-tok=AAABgy7n5rkA0S-eX-5GZ9PDRQ&clientType=web&modTime=1662937701037&profileid=5963708204&triton-uid=cookie%3A453f4d38-29c1-4940-818c-eecc764ba654&host=webapp.MX&devicename=web-desktop&an-uid=312043326336659464&subscription_type=free&territory=MX&stationid=8555
 
 #EXTINF:-1 radio="true" ,radio 1  tvg-logo="https://i.iheart.com/v3/re/new_assets/62eb2b315dd4925261469706?ops=fit(480%2C480)%2Cresize(0%2C195)" group-title="Clásica", Clásica Radio
-https://27143.live.streamtheworld.com/ACIR47_S01AAC
+https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR47_S01AAC.m3u8
 
 #EXTINF:-1 radio="true" ,radio 1  tvg-logo="https://i.iheart.com/v3/re/new_assets/5bc5ed95c7977ca1c9302289?ops=fit(480%2C480)%2Cresize(0%2C195)" group-title="Inglés", Azul 89 Clásicos
 https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR24_S01AAC.m3u8
