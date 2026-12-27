@@ -111,8 +111,8 @@ https://27143.live.streamtheworld.com/ACIR22_S01AAC
 #EXTINF:-1 radio="true" ,radio 1  tvg-logo="https://i.iheart.com/v3/re/new_assets/612ec72964bb02fe9aca745b?ops=fit(480%2C480)%2Cresize(0%2C195)" group-title="Mexicana", Mariacheño y algo más
 https://18733.live.streamtheworld.com/ACIR49_S01AAC
 
-#EXTINF:-1 radio="true" ,radio 1  tvg-logo="https://i.iheart.com/v3/re/new_assets/5bc5eda9c7977ca1c930228b?ops=fit(480%2C480)%2Cresize(0%2C195)" group-title="Inglés", City Chill Soft
-https://27143.live.streamtheworld.com/ACIR25_S01AAC
+#EXTINF:-1 radio="true" ,radio 1  tvg-logo="https://i.iheart.com/v3/re/new_assets/5bc5eda9c7977ca1c930228b?ops=fit(480%2C480)%2Cresize(0%2C195)" group-title="Inglés", Chill City
+https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR25_S01AAC.m3u8
 
 #EXTINF:-1 radio="true" ,radio 1  tvg-logo="https://i.iheart.com/v3/re/new_assets/5bd35fe16217a1eceece2270?ops=fit(480%2C480)%2Cresize(0%2C195)" group-title="Instrumental", Piano Landscapes
 https://27143.live.streamtheworld.com/ACIR23_S01AAC
