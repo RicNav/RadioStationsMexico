@@ -75,8 +75,8 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR09_S01AAC.
 #EXTINF:-1 radio="true" ,radio 1 tvg-logo="https://i.iheart.com/v3/re/assets.streams/6ad797c05d42996d19540bdb?ops=ratio%281%2C1%29%2Cscale%28342%2C0%29&cacheable=true" group-title="Baladas, Romántica y Pop Latino", Las Imprescindibles de Felicidad Clásicas 70 y 80s
 https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR18_S01AAC.m3u8
 
-#EXTINF:-1 radio="true" ,radio 1 tvg-logo="https://i.iheart.com/v3/re/new_assets/5cb764bf2ee23a1013a58391?ops=fit(480%2C480)%2Cresize(0%2C195)" group-title="Baladas, Romántica y Pop Latino", Las Llegadoras de Felicidad Romanticas 60 y 70s
-https://27143.live.streamtheworld.com/ACIR19_S01AAC
+#EXTINF:-1 radio="true" ,radio 1 tvg-logo="https://i.iheart.com/v3/re/assets.streams/68c1b270941ec01dfd9a1ddd?ops=ratio%281%2C1%29%2Cscale%28342%2C0%29&cacheable=true" group-title="Baladas, Romántica y Pop Latino", Las Llegadoras de Felicidad Romanticas 60 y 70s
+https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR18_S01AAC.m3u8
 
 #EXTINF:-1 radio="true" ,radio 1 tvg-logo="https://i.iheart.com/v3/re/new_assets/5cb764bf2ee23a1013a58392?ops=fit(480%2C480)%2Cresize(0%2C195)" group-title="Rock&Roll", El Rockódromo en Felicidad 50s y 60s Rockodromo, Rock&Roll y Balada
 https://27143.live.streamtheworld.com/ACIR15_S01AAC
